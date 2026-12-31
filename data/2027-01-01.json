@@ -1,0 +1,150 @@
+{
+  "date": "2027-01-01",
+  "theme": "The Margin Pivot: Profitability Over Scale in Enterprise Tech",
+  "theme_image_query": "startup office team finance",
+  "brief": [
+    {
+      "title": "Pocket Entertainment Posts 65% Revenue Surge",
+      "summary": "The AI entertainment powerhouse behind Pocket FM and Pocket Saga reached adjusted EBITDA profitability in FY26 while slashing net losses by 70%, proving that content platforms can achieve sustainable unit economics.",
+      "url": "https://yourstory.com/2026/12/pocket-entertainment-sees-65-rise-in-revenues-for-fy26-losses-down-70",
+      "domain": "pocketfm.com",
+      "region": "global",
+      "sector": "non_ai",
+      "image_query": "mobile app entertainment media",
+      "image": "https://images.pexels.com/photos/4114788/pexels-photo-4114788.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+    },
+    {
+      "title": "Quantum Systems Clears $11B Valuation Milestone",
+      "summary": "Securing a fresh funding haul, the European dual-use drone maker shows that hardware startups building critical defense and industrial infrastructure command massive private market premiums.",
+      "url": "https://sifted.eu/articles/quantum-systems-hits-11bn-valuation-with-fresh-funding/",
+      "domain": "quantum-systems.com",
+      "region": "global",
+      "sector": "non_ai",
+      "image_query": "drone technology flight test",
+      "image": "https://images.pexels.com/photos/28861949/pexels-photo-28861949.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+    },
+    {
+      "title": "AI Graveyard Highlights High Startup Mortality",
+      "summary": "As high-profile casualties like Apple's delayed Siri updates and OpenAI's overambitious app projects pile up, investors are waking up to the reality that raw computing power cannot substitute for genuine product-market fit.",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "domain": "techcrunch.com",
+      "region": "global",
+      "sector": "ai",
+      "image_query": "server room data center",
+      "image": "https://images.pexels.com/photos/37730212/pexels-photo-37730212.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+    },
+    {
+      "title": "MoveInSync Files IPO Papers to Tap Public Markets",
+      "summary": "Backed by Nexus Ventures and Qualcomm, the workplace commute platform is taking its enterprise logistics model public, signaling a maturation phase for India's B2B SaaS and mobility sector.",
+      "url": "https://yourstory.com/2026/12/nexus-ventures-qualcomm-backed-moveinsync-files-ipo-papers",
+      "domain": "moveinsync.com",
+      "region": "india",
+      "sector": "non_ai",
+      "image_query": "corporate office transit",
+      "image": "https://images.pexels.com/photos/8052644/pexels-photo-8052644.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+    },
+    {
+      "title": "Spinny Grows FY26 Revenue 25% to \u20b95,820 Crore",
+      "summary": "Valuedrive Technologies, operator of used-car platform Spinny, expanded top-line performance while keeping operating leverage tight, reinforcing consumer trust in organized secondary markets.",
+      "url": "https://inc42.com/buzz/spinnys-revenue-jumps-25-yoy-to-%e2%82%b95820-cr-in-fy26/",
+      "domain": "spinny.com",
+      "region": "india",
+      "sector": "non_ai",
+      "image_query": "car dealership showroom",
+      "image": "https://images.pexels.com/photos/395537/pexels-photo-395537.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+    }
+  ],
+  "breakdown": {
+    "company": "Bombay Shaving Company",
+    "domain": "bombayshavingcompany.com",
+    "category": "IIM Udaipur Alumnus Founder",
+    "what": "A direct-to-consumer men's grooming brand selling razors, shave and beard care, and skincare, built around a subscription model for recurring blade and cream refills.",
+    "why": "One of India's best-known homegrown D2C grooming brands, backed by investors including Reckitt, Colgate-Palmolive, and Sixth Sense Ventures \u2014 a legacy-category startup that scaled against global incumbents like Gillette."
+  },
+  "trend_cards": [
+    {
+      "headline": "The Era of Growth at All Costs Is Dead",
+      "insight": "With global startup funding consolidating around disciplined cash flow, the 2026 cohort of newly minted unicorns faced harsher scrutiny than any prior generation. Investors now demand visible paths to adjusted EBITDA before writing nine-figure checks.",
+      "image_query": "financial chart down turn",
+      "image": "https://images.pexels.com/photos/39494584/pexels-photo-39494584.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+    },
+    {
+      "headline": "B2B Infrastructure Outlasts Consumer Hype",
+      "insight": "While consumer AI projects populate startup graveyards due to low retention, B2B platforms like MoveInSync file for public listings by solving mission-critical operational inefficiencies for legacy employers.",
+      "image_query": "corporate boardroom meeting",
+      "image": "https://images.pexels.com/photos/7433847/pexels-photo-7433847.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+    },
+    {
+      "headline": "India's Tech Hubs Diversify Beyond Bengaluru",
+      "insight": "While Bengaluru retained the national funding crown in 2026, emerging hubs like Hyderabad successfully bucked the broader macroeconomic slowdown by attracting specialized deep tech and logistics capital.",
+      "image_query": "modern city skyline india",
+      "image": "https://images.pexels.com/photos/5414582/pexels-photo-5414582.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+    },
+    {
+      "headline": "Hardware Security Commands Premium Valuations",
+      "insight": "European dual-use scaleups like Quantum Systems reaching an $11 billion valuation highlight how geopolitical shifts have turned defense tech and autonomous hardware into premier venture asset classes.",
+      "image_query": "industrial manufacturing robotics",
+      "image": "https://images.pexels.com/photos/34207359/pexels-photo-34207359.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+    },
+    {
+      "headline": "The Trap of Subsidized Revenue Growth",
+      "insight": "Intercity mobility startups like Zingbus voluntarily skipping thousands of holiday trips to protect margins show a maturing founder mindset that prioritizes unit economics over vanity gross merchandise value figures.",
+      "image_query": "empty highway travel",
+      "image": "https://images.pexels.com/photos/96106/pexels-photo-96106.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+    },
+    {
+      "headline": "Public Markets Reward Rigorous Financial Governance",
+      "insight": "As seen with major Indian tech IPO filings, companies are reinstating seasoned CFOs and reining in burn rates months ahead of public debuts to satisfy institutional investors who have zero tolerance for accounting surprises.",
+      "image_query": "stock exchange trading floor",
+      "image": "https://images.pexels.com/photos/534216/pexels-photo-534216.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+    }
+  ],
+  "builder_lexicon": {
+    "term": "Burn Rate",
+    "definition": "The rate at which a company consumes its cash reserves to cover operating losses before achieving positive cash flow.",
+    "why_it_matters": "Understanding burn rate tells a founder exactly how much time remains to hit critical product milestones before requiring emergency capital injections.",
+    "real_world_example": "Many high-burn AI startups were forced to restructure in 2026 as venture capitalists tightened capital access.",
+    "reading_time": "20 sec read"
+  },
+  "editors_note": {
+    "paragraphs": [
+      "The narrative of the tech ecosystem has completed its pendulum swing. For years, excess liquidity rewarded top-line vanity metrics and unconstrained cash burn. Today's market rewards something far more difficult: operational discipline, sticky customer retention, and a credible bridge to profitability.",
+      "For aspiring founders, this shift changes the playbook entirely. Building a durable company is no longer about raising the largest round, but about proving that every dollar of input generates sustainable economic value. Master your unit economics early, because the public markets have made it clear they will no longer subsidize endless growth without a bottom line."
+    ]
+  },
+  "daily_question": {
+    "question": "What primary operational advantage allowed B2B platforms like MoveInSync to pursue public listings while consumer apps struggled?",
+    "options": [
+      "Heavy reliance on venture capital subsidies",
+      "Deep workflow stickiness and high enterprise switching costs",
+      "Infinite consumer acquisition through viral social media marketing",
+      "Zero regulatory compliance requirements"
+    ],
+    "correct_index": 1,
+    "explanation": "B2B platforms that embed themselves into mandatory corporate workflows achieve high customer retention and pricing power, insulating them from market volatility."
+  },
+  "daily_case": {
+    "scenario": "You are the CEO of an enterprise software startup experiencing 50% year-on-year revenue growth, but your burn rate requires you to raise a new funding round within six months in a tightening capital market. Your board urges you to cut marketing expenses immediately to extend runway, even if it slows growth.",
+    "options": [
+      "Ignore the board, double down on paid acquisition to maintain your growth narrative for the next raise.",
+      "Freeze hiring and cut unprofitable customer acquisition channels to achieve cash-flow break-even within two quarters.",
+      "Pivot the company entirely into a different sector to chase the latest venture capital hype cycle.",
+      "Liquidate company assets and return remaining cash to investors before runway runs out."
+    ],
+    "best_option_index": 1,
+    "analysis": {
+      "reasoning": "In a capital-constrained environment, extending runway by achieving cash-flow discipline removes existential funding risk and gives management operational control.",
+      "trade_offs": "Slowing growth to protect margins sacrifices top-line velocity and may require resetting valuation expectations in future financing rounds."
+    }
+  },
+  "founder_spotlight": {
+    "name": "Rohit Jaiswal",
+    "linkedin_url": "https://in.linkedin.com/in/rohitjaiswal19",
+    "photo_url": "https://res.cloudinary.com/nyfdso4y/image/upload/v1788458762/founder-photos/rohit-jaiswal--bombay-shaving-company.jpg",
+    "company": "Bombay Shaving Company",
+    "status": "alumnus",
+    "batch_or_year": "2014",
+    "learning": "Grooming was something men just did, not something worth building a brand around \u2014 until four co-founders decided otherwise. The biggest opportunity isn't always a new problem; sometimes it's an old, unglamorous one nobody bothered to make delightful."
+  },
+  "theme_image": "https://images.pexels.com/photos/7876722/pexels-photo-7876722.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+}
